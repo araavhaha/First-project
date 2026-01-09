@@ -1,7 +1,5 @@
 # First-project
 
-Project Nova
-
 A lightweight experimental project built to test ideas, learn new concepts, and create something functional out of curiosity.
 
 🚀 About the Project
